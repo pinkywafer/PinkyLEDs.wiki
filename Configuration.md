@@ -1,4 +1,3 @@
-## Configuration
 The following options need to be set in the `config.h` file
 For more information on recommended pins for different boards, see: [Pin Recommendations](PinRecomendations)
 
