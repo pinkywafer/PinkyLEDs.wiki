@@ -13,7 +13,6 @@ Open the Arduino IDE and select `Tools` then `Manage Libraries`  At the top sear
             * for ESP32: `https://dl.espressif.com/dl/package_esp32_index.json`
 
         * Next, in the Arduino IDE, go to `Tools`... `Board:`... `Boards Manager`, search for and install either ESP32 or ESP8266 as required.
-    * If you want to use E1.31 you will also need the ESPAsyncE131 and the ESPAsyncUDP libraries.  If you do not already have them installed, see the information [here](E131Libraries.md)
     * If you want to use Rotary Encoders for brightness and / or speed control, you will need to install the **RotaryEncoder** by **Matthias Hertel** library. Install the latest version from `Tools`...`Manage Libraries`
     * If you want to use E1.31, you will need the ESPAsyncE131 and ESPAsyncUDP libraries:
         * _Installation instructions not yet complete_
