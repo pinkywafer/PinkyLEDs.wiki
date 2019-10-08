@@ -1,4 +1,3 @@
-## Recommended Pins:
 choose your board:
 * [D1 Mini and NodeMCU](#D1-Mini-and-NodeMCU)
 * [DOIT ESP32 DEVKIT V1](#DOIT-ESP32-DEVKIT-V1)
