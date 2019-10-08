@@ -1,4 +1,3 @@
-## Setup
 * The first thing you will need is the Arduino IDE.  If you don't already have it installed, you can download it [here](https://www.arduino.cc/en/main/software). Download and install it on your system.
     * In the Arduino IDE, you will need to add some additional libraries:
 Open the Arduino IDE and select `Tools` then `Manage Libraries`  At the top search for and add the following libraries:
