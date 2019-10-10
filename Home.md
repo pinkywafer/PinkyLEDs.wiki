@@ -4,3 +4,5 @@ Other options are available: MQTT Discoverry (for Home assistant), buttons, rota
 * [Required Libraries](Required-Libraries)
 * [Setup](Setup)
 * [Configuration](Configuration)
+
+This project was originally forked from: https://github.com/Snipercaine/Holiday-LED-files.  This was expanded to add buttons to control on/off, colour selection, and effect selection (at the request of my daughter who likes to have as many ways to control anything as possible!!)
