@@ -25,8 +25,12 @@ For more information on recommended pins for different boards, see: [Pin Recomme
 | `EFFECT_BUTTON_PIN` | The pin your effect button (or rotary encoder push) is connected to (Remove if not effect power button) | `#define EFFECT_BUTTON_PIN 21` |
 | `BRIGHTNESS_ENCODER_DT` | The pin your Brightness encoder DT is connected to (Remove if not using brightness encoder) | `#define BRIGHTNESS_ENCODER_DT 25` |
 | `BRIGHTNESS_ENCODER_CLK` | The pin your Brightness encoder CLK is connected to (Remove if not using brightness encoder) | `#define BRIGHTNESS_ENCODER_CLK 26` |         
-| `SPEED_ENCODER_DT | The pin your Speed encoder DT is connected to (Remove if not using Speed encoder) | `#define SPEED_ENCODER_DT 32`|
+| `SPEED_ENCODER_DT` | The pin your Speed encoder DT is connected to (Remove if not using Speed encoder) | `#define SPEED_ENCODER_DT 32`|
 | `SPEED_ENCODER_CLK` | The pin your Speed encoder CLK is connected to (Remove if not using Speed encoder) | `#define SPEED_ENCODER_CLK 33` |
 | `BRIGHTNESS_ENCODER_LESS_STEPS` | reduces the steps needed for the brightness encoder (remove if encoder is too responsive) | |
 | `SPEED_ENCODER_LESS_STEPS` | reduces the steps needed for the speed encoder (remove if encoder is too responsive) | |
+| `AUDIO_REACTIVE_PIN` | The analog pin that the analog input from the microphone module is connected to (remove if not using microphone module)| `#define AUDIO_REACTIVE_PIN   A0` |
+| `AUDIO_HIGH_LEVEL` | Audio High level sensitivity adjustment (Remove if not using audio input) | `#define AUDIO_HIGH_LEVEL 50` |
+| `AUDIO_LOW_LEVEL` | Audio low level sensitivity adjustment(Remove if not using audio input) | `#define AUDIO_LOW_LEVEL 0` |
 
+_Note that the sensitivity of the microphone module can be adjusted using the pot on the board.  I found it best to adjust so that any sound starts to illuminate the LED2 on the microphone module. The `AUDIO_HIGH_LEVEL` and `AUDIO_LOW_LEVEL` are limiting ranges and may be adjusted to suit._
