@@ -15,3 +15,4 @@ or
 Optional Extras
 * [Rotary Encoders](https://amzn.to/329f0Aw)
 * [Pushbuttons](https://amzn.to/2nyFHQ0)
+* [Microphone Module](https://amzn.to/32gRqln)
