@@ -11,7 +11,7 @@ For more information on recommended pins for different boards, see: [Pin Recomme
 | `MQTT_PASSWORD` | Your MQTT password | `#define MQTT_PASSWORD "MQTTpassword"`
 | `DEVICE_NAME` | The Unique name for this device | `#define DEVICE_NAME "myPinkyLED1"` |
 | `LED_TYPE` |  Your LED type WS2812 / WS2811 | `#define LED_TYPE WS2812` |
-| `COLOR_ORDER` | your color order (normally: RGB for WS2811 | GRB for WS2812) | `#define COLOR_ORDER GRB` |
+| `COLOR_ORDER` | your color order (normally: RGB for WS2811 or GRB for WS2812) | `#define COLOR_ORDER GRB` |
 | `NUM_LEDS` | The number of LEDs you are connecting | `#define NUM_LEDS 150`|
 | `DATA_PIN` | The Pin the LEDs are connected to | `#define DATA_PIN 23` |
 | `OTA_PASSWORD` | the password for remote uploads via the ArduinoIDE | `#define OTA_PASSWORD "myOTApassword"` |
