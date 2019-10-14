@@ -17,7 +17,7 @@ For more information on recommended pins for different boards, see: [Pin Recomme
 | `OTA_PASSWORD` | the password for remote uploads via the ArduinoIDE | `#define OTA_PASSWORD "myOTApassword"` |
 | `USE_DISCOVERY` | Sets remote discovery for home assistant.  Remove if you do not want to use discovery| |
 | `USE_WHITE_BALANCE_FOR_SPEED` | Uses Home Assistant's built in White Value slider for animation speed.  Remove if you do not want to use the white value slider for animation speed | |
-| `MQTT_GROUP_TOPIC` | MQTT group topic of your own choice. Useful for controlling a group of PinkyLEDs with one MQTT command. Remove if not wanted  | `#define MQTT_GROUP_TOPIC "cmnd/outsidePinkyLEDs" |
+| `MQTT_GROUP_TOPIC` | MQTT group topic of your own choice. Useful for controlling a group of PinkyLEDs with one MQTT command. Remove if not wanted  | `#define MQTT_GROUP_TOPIC "cmnd/outsidePinkyLEDs"` |
 | `ENABLE_E131` | Enables E1.31 Remove if you do not want to use E1.31 | |
 | `UNIVERSE_START` | The first universe to listen for on E1.31  Remove if not using E1.31 | `#define UNIVERSE_START 1` |
 | `POWER_BUTTON_PIN` | The pin your power button (or rotary encoder push) is connected to (Remove if not using power button) | `#define POWER_BUTTON_PIN  18` |
